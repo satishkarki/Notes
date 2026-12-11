@@ -48,6 +48,20 @@ Since my project is stored somewhere else, I will have to source the software su
 ```bash
 source /Users/satish.karki/Desktop/Digital_Design/oss-cad-suite/environment.fish
 ```
+
+Executing the OSS CAD Suite like this each time is not ideal for me. So in fish, I am creating a function that will run the above source command.
+
+```bash
+function CAD
+    source /Users/satish.karki/Desktop/Digital_Design/oss-cad-suite/environment.fish
+end
+```
+```bash
+funcsave CAD_Start
+
+# Now instead of typing the source command and the whole path, I can siply run the tool chain using the command `CAD_Start`
+```
+
 ```bash
 # This asks Icarus to compile the circuit and testbench. The -g2012 option enables its SystemVerilog language mode.
 
