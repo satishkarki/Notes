@@ -74,3 +74,5 @@ end architecture behavioral;
 The name behavioral is a name we chose for this architecture. VHDL does not treat the word as a special keyword.
 
 
+
+
